@@ -15,10 +15,10 @@
     },
     "require-dev": {
         "infection/infection": "^0.35.15",
-        "laminas/laminas-diactoros": "^3.10.0",
-        "phpstan/phpstan": "^2.3.7",
+        "laminas/laminas-diactoros": "^3.10.1",
+        "phpstan/phpstan": "^2.4.0",
         "phpstan/phpstan-phpunit": "^2.1.7",
-        "phpunit/phpunit": "^13.5.0",
+        "phpunit/phpunit": "^13.5.1",
         "slam/php-cs-fixer-extensions": "^3.16.0"
     },
     "autoload": {
